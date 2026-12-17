@@ -1,0 +1,10 @@
+{
+  "name": "Remix Remix Digital Saathi – Your Friendly Digital Learning Companion",
+  "description": "An accessible, multilingual digital literacy portal helping elderly citizens and first-time smartphone users learn smartphones, safe UPI payments, WhatsApp, everyday apps, and online fraud protection in English and Hindi.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
